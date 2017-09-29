@@ -18,6 +18,6 @@ After commit, using:
 git push upstream master
 git checkout github
 git merge upstream/master
-git push origin master
+git push -f origin master
 ```
 
