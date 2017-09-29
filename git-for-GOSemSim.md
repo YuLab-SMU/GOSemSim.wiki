@@ -2,6 +2,7 @@ due to the [issue](https://github.com/Bioconductor/bioc_git_transition/issues/38
 
 ```
 git clone git@github.com:GuangchuangYu/GOSemSim.git
+cd GOSemSim
 git remote add upstream git@git.bioconductor.org:packages/GOSemSim.git
 git fetch --all
 git checkout master
