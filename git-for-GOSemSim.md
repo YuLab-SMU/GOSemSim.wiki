@@ -19,5 +19,6 @@ git push upstream master
 git checkout github
 git merge upstream/master
 git push -f origin master
+git checkout master
 ```
 
