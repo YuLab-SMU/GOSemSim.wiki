@@ -17,7 +17,7 @@ After commit, using:
 ```
 git push upstream master
 git checkout github
-git merge upstream master
+git merge upstream/master
 git push origin master
 ```
 
